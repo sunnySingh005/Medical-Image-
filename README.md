@@ -1,2 +1,2 @@
 # Medical-Image-
-This is a medical image analysis fronted
+This is a medical image analysis 
