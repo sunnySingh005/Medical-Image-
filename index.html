@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Medical Image Analysis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<!-- Navigation -->
+  <nav>
+    <div class="logo">🩺 MedImage AI</div>
+    <ul>
+      <li><a href="#" class="active" onclick="showSection('homeSection', this)">Home</a></li>
+      <li><a href="#" onclick="showSection('aboutSection', this)">About</a></li>
+      <li><a href="#" onclick="showSection('contactSection', this)">Contact</a></li>
+      <li><a href="#" onclick="showSection('authSection', this)">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <div class="section active" id="homeSection">
+    <h1>Welcome to Medical Image Analysis</h1>
+    <p>Analyze medical images securely using AI. Use our tools to scan and detect abnormalities quickly and easily.</p>
+  </div>
+
+  <!-- About Section -->
+  <div class="section" id="aboutSection">
+    <h1>About Us</h1>
+    <p>"Our AI-powered medical image analysis tool helps healthcare professionals detect patterns and anomalies in images efficiently, supporting better diagnosis and patient care."</p>
+    <p class="who">Who We Are</p>
+    <p>We are a team of AI engineers and healthcare professionals working together to make medical diagnostics faster and smarter using modern technologies like machine learning and deep learning.</p>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="section" id="contactSection">
+    <h1>Contact Us</h1>
+    <p>Have a question, suggestion, or feedback? Reach out to us.</p>
+    <div class="contact-info">
+      <p>📍 Address: Budge Budge Institute of Technology, Kolkata, West Bengal</p>
+      <p>📞 Phone: 7482941969</p>
+      <p>📧 Email: sunykmr5760@gmail.com</p>
+    </div>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea rows="4" placeholder="Type your message..." required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <!-- Login / Signup Section -->
+  <div class="section" id="authSection">
+    <h1>Login / Sign Up</h1>
+    <button class="btn btn-login" onclick="openModal('loginModal')">Login</button>
+    <button class="btn btn-signup" onclick="openModal('signupModal')">Sign Up</button>
+  </div>
+
+  <!-- Scan Section -->
+  <div class="section" id="scanSection">
+    <h1>Medical Image Scan</h1>
+    <label class="upload-box">
+      <span>📤 Click to Upload Medical Image</span>
+      <input type="file" id="imageInput" accept="image/*">
+    </label>
+    <div class="preview" id="preview"></div>
+    <button class="btn-scan" id="scanBtn" disabled>🔍 Scan Image</button>
+    <div class="result-box" id="resultBox">
+      <h3>🧠 Analysis Result</h3>
+      <p id="resultText">No analysis yet.</p>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <button class="close-btn" onclick="closeModal('loginModal')">&times;</button>
+      <h2>Login</h2>
+      <input type="email" id="loginEmail" placeholder="Gmail" required>
+      <input type="password" id="loginPassword" placeholder="Password" required>
+      <button class="btn btn-login" onclick="login()">Login</button>
+    </div>
+  </div>
+
+  <!-- Signup Modal -->
+  <div class="modal" id="signupModal">
+    <div class="modal-content">
+      <button class="close-btn" onclick="closeModal('signupModal')">&times;</button>
+      <h2>Sign Up</h2>
+      <input type="text" id="firstName" placeholder="First Name" required>
+      <input type="text" id="lastName" placeholder="Last Name" required>
+      <input type="email" id="signupEmail" placeholder="Gmail" required>
+      <input type="password" id="signupPassword" placeholder="Password" required>
+      <button class="btn btn-signup" onclick="signup()">Sign Up</button>
+    </div>
+  </div>
+  <!-- Home Section -->
+<div class="section active" id="homeSection">
+  <h1>Welcome to Medical Image Analysis 🩺</h1>
+  <p style="margin-top:1rem; font-size:1.05rem; line-height:1.6;">
+    Our platform uses the power of <strong>Machine Learning (ML)</strong> to analyze medical images such as X-rays, MRIs, and CT scans. 
+    By applying advanced AI models, we help healthcare professionals detect patterns, identify potential diseases, 
+    and support faster and more accurate diagnoses.
+  </p>
+
+  <div style="margin-top:1.5rem; text-align:left;">
+    <h2 style="color:#1e90ff; margin-bottom:0.5rem;">✨ Key Features:</h2>
+    <ul style="list-style:disc; margin-left:1.5rem; line-height:1.8; color:#444;">
+      <li>🧠 <strong>AI-Powered Image Analysis</strong> — detects abnormalities in medical scans with accuracy.</li>
+      <li>📤 <strong>Easy Upload</strong> — upload images directly through our secure platform.</li>
+      <li>⚡ <strong>Fast Results</strong> — get instant preliminary reports in seconds.</li>
+      <li>🔒 <strong>Secure & Confidential</strong> — your data is encrypted and protected.</li>
+    </ul>
+  </div>
+
+  <div style="margin-top:1.5rem; text-align:left;">
+    <h2 style="color:#1e90ff; margin-bottom:0.5rem;">📌 Why Choose This Platform?</h2>
+    <p style="color:#555; line-height:1.6;">
+      Traditional manual image analysis can be time-consuming and prone to human error. 
+      With AI integration, our system assists radiologists and doctors by highlighting regions of interest, 
+      improving accuracy, and enabling early detection of diseases. 
+      It is especially useful in hospitals, diagnostic labs, and research institutions.
+    </p>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
